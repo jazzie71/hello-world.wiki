@@ -1,0 +1,10 @@
+Java and cross-platform app development
+There has been a lot of talk about whether Java should be used to build cross-platform mobile applications. As the name suggests, cross-platform mobile applications are the ones which develope for both Android and iOS. Java has been looking forward to developing a compatible code that will work flawlessly for both platforms. Though, at present, there has been some news regarding JUniversal. It is the latest Java-based approach which is aimed to help the programmers develop high-quality cross-platform mobile applications. Basically, with the help of the latest features, you can reuse the codes on different operating systems. It not only saves time but also makes the process a lot more efficient.
+
+Java has a huge scope in the world of Android
+Android, being one of the most popular operating systems, has a huge number of users. Thus, Java engineers need to focus on developing apps for Android. There are some courses which can be undertaken to learn Java for Android programming as well. As, it seems like in the future, the requirements of Java developers who can make cross-platform or Android mobile apps will increase, therefore, it is important to upgrade your skills to become a topnotch Java developer.
+
+There have been plenty of Java courses that focus on teaching the art of developing mobile applications using Java as well. So, interested people should take up the courses to expand their knowledge.
+
+Java is a good choice for mobile app development, though, at the same time, there are a lot of new additions that can be done to make Java a better choice. Java programming is all about solving the problems by finding the solutions yourself. It is much more than studying the syntax as well as guidelines. Apart from learning the directions to model simple class relations, it is also important to learn the basics of Java that are specific for a particular platform. Learning Java specifically for, the development of mobile applications might require more effort. But, at the end of the say, it will be worth it.
+
